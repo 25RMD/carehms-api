@@ -1,6 +1,6 @@
 # CareHMS API — Hospital Management System Backend
 
-A REST API for a hospital management system, built with **Spring Boot** and **PostgreSQL**. It manages patient records, patient contacts and sponsor (payer) information, and is the backend for the [Hospital Management System frontend](https://github.com/25RMD/Hospital-Management-System-frontend).
+A REST API for a hospital management system, built with **Spring Boot** and **PostgreSQL**. It manages patient records, patient contacts and sponsor (payer) information, and is the backend for the [CareHMS Dashboard](https://github.com/25RMD/carehms-dashboard).
 
 ## Features
 
